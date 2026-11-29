@@ -69,13 +69,6 @@ export default function Hero() {
       colors: ['#06B6D4', '#38bdf8', '#F8FAFC', '#1E293B']
     });
 
-    const link = document.createElement('a');
-    link.href = '/MUHAMMAD_SHIFAN_S_Resume.pdf';
-    link.download = 'MUHAMMAD_SHIFAN_S_Resume.pdf';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-
     setTimeout(() => setResumeDownloaded(false), 4000);
   };
 
@@ -188,7 +181,9 @@ export default function Hero() {
               </a>
 
               {/* CTA 2: Download Resume */}
-              <button
+              <a
+                href="/Muhammad_Shifan_Resume.pdf"
+                download="Muhammad_Shifan_Resume.pdf"
                 onClick={handleDownloadResume}
                 onMouseEnter={() => soundFx.playHover()}
                 className="btn-secondary hero-btn"
@@ -208,7 +203,7 @@ export default function Hero() {
                     <span>Download Resume</span>
                   </>
                 )}
-              </button>
+              </a>
             </div>
 
             {/* Social Links & Quick Connect */}
